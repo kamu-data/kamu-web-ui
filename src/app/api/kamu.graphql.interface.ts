@@ -5566,7 +5566,7 @@ export type ResourceHeaders = {
    * resources.
    */
   labels: Scalars['ResourceLabels']['output'];
-  /** Symbolic name of a resource that identifies it within a scope of an onwing account. */
+  /** Symbolic name of a resource that identifies it within a scope of an owning account. */
   name: Scalars['ResourceName']['output'];
   /**
    * References to resources that created this resource. Used for lineage tracking and cascading
@@ -6125,7 +6125,7 @@ export type ResourcesMut = {
   /**
    * Requests deletion of the resources identified by the given references.
    * Names match live resources only; an id also matches a resource being
-   * deleted, which retries its cleanup
+   * deleted, whose deletion is then requested again
    */
   delete: ResourceDeleteOutcome;
 };
